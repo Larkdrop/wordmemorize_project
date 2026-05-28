@@ -1,2 +1,4 @@
-# wordmemorize_project
-A starter project for Java backend development
+后台访问端口：localhost：9999，移动端：华为鸿蒙的手机模拟器
+
+需要radis，自己在yml配置一下ai和短信数据库之类的
+

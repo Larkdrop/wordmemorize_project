@@ -1,0 +1,3 @@
+insert into user_checkin_statistics(id, user_id, total_days, max_continuous_days, cur_continuous_days, max_continuous_start_date, cur_continuous_start_date) values (1, 1, 0, 0, 0, null, null);
+insert into user_checkin_statistics(id, user_id, total_days, max_continuous_days, cur_continuous_days, max_continuous_start_date, cur_continuous_start_date) values (2, 2, 10, 2, 1, '2020-01-01', '2020-10-01');
+insert into user_checkin_statistics(id, user_id, total_days, max_continuous_days, cur_continuous_days, max_continuous_start_date, cur_continuous_start_date) values (3, 3, 10, 10, 10, '2020-01-01', '2020-01-01');
